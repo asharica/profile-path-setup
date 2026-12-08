@@ -1,0 +1,10 @@
+{
+  "candidates": [
+    "~/.local/bin",
+    "~/bin",
+    "~/.cargo/bin",
+    "/usr/local/bin",
+    "/opt/homebrew/bin"
+  ],
+  "require_directory": true
+}
